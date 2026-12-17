@@ -9,6 +9,30 @@ A test bench for a heterogeneous multi-robot factory (semester project, Prof. Pr
 
 One app, two deliverables: the **MRTA window** (`/mrta`) and the **MAPF window** (`/mapf`) each show one module on its own; the main page shows both together.
 
+**Live app:** https://mrta-mapf.vercel.app · **Full documentation:** [`docs/`](docs/README.md) · **Who did what:** [`docs/CONTRIBUTIONS.md`](docs/CONTRIBUTIONS.md)
+
+| Team member | Module |
+|---|---|
+| Samyak Bansal | Factory layout + MAPF (multi-agent path finding) |
+| Sambhav Jain | MRTA (task allocation + scheduling) |
+
+Supervisor: Prof. Pranjal Vyas.
+
+## Documentation
+
+| Page | Covers |
+|---|---|
+| [Overview](docs/01-overview.md) | The problem from the basics, glossary |
+| [Architecture](docs/02-architecture.md) | Engine, browser worker, feedback loop, events |
+| [Shared interface](docs/03-shared-interface.md) | Data passed between MRTA and MAPF |
+| [Algorithms](docs/04-algorithms.md) | All 25 algorithms, papers, sample results |
+| [Scenarios](docs/05-scenarios.md) | Factory JSON format and validation |
+| [Running and deploying](docs/06-running-and-deploying.md) | Local setup, env vars, Vercel |
+| [Testing](docs/07-testing.md) | Test layers and what "valid" means |
+| [Your own algorithm](docs/08-writing-your-own-algorithm.md) | Plug-in templates |
+| [Limitations and future work](docs/09-limitations-and-future-work.md) | What is simplified, next steps |
+| [References](docs/10-references.md) | Papers |
+
 ## Status (honest)
 
 * Working and tested: engine (114 tests), 14 MRTA algorithms and 11 MAPF algorithms (see the table below), every one documented with how it works, its supporting papers and how close it is to the paper (shown under each algorithm in the Run window), events (blocked cells, robot failure/recovery), validators, in-browser Python (Pyodide), Run/Plan editor/Import/Compare tabs, module windows.
@@ -47,6 +71,14 @@ Not implemented (read for related work): CCBS continuous-time MAPF and windowed 
 
 A third sample, `scenarios/busy_factory.json` (6 robots, 6 products, a blocked aisle), shows the differences between the planners better than the small sample.
 
+## Access for collaborators
+
+The repository is private. Collaborators added by the owner (Settings → Collaborators) can open it on GitHub and clone it with their own GitHub account:
+
+```bash
+git clone https://github.com/samyakbansal5-eng/mrta_mapf.git
+```
+
 ## Layout
 
 ```
@@ -57,6 +89,7 @@ python/tests           pytest suite
 scenarios/             sample factory + events
 plugins-examples/      templates to copy for your own MRTA / MAPF algorithm
 web/                   Next.js app (UI, Claude convert route, Pyodide worker)
+docs/                  full documentation (start at docs/README.md)
 ```
 
 ## Run locally
