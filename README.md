@@ -73,7 +73,7 @@ A third sample, `scenarios/busy_factory.json` (6 robots, 6 products, a blocked a
 
 ## Access for collaborators
 
-The repository is private. Collaborators added by the owner (Settings → Collaborators) can open it on GitHub and clone it with their own GitHub account:
+The repository is public, so anyone can read, clone or fork it without an account. Collaborators added by the owner (Settings → Collaborators → Add people) can also push branches and open pull requests here, and keep access if the repository is ever made private:
 
 ```bash
 git clone https://github.com/samyakbansal5-eng/mrta_mapf.git

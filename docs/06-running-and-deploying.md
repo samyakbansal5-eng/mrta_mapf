@@ -13,7 +13,7 @@ git clone https://github.com/samyakbansal5-eng/mrta_mapf.git
 cd mrta_mapf
 ```
 
-The repository is private, so you must be signed in to GitHub as the owner or as a collaborator (see [the main README](../README.md#access-for-collaborators)).
+The repository is public, so cloning needs no account. To push changes you must be the owner or a collaborator (see [the main README](../README.md#access-for-collaborators)).
 
 ## 2. Run the engine from Python (no browser)
 
